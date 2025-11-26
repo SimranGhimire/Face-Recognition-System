@@ -34,5 +34,4 @@ You can upload a face image and the app predicts which person it is from the tra
 ---
 
 ## License
-This project is licensed under the Creative Commons Attribution-NoDerivatives 4.0 International License (CC BY-ND 4.0).  
-You may view and share this project but are not allowed to modify or redistribute modified versions.
+This project is licensed under the MIT license.
